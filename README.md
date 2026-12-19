@@ -9,7 +9,7 @@ Attorney in Dallas, Texas. I build reviewed, tested AI workflows for legal and k
 - [Contract anatomy explorer](https://amanuelmamo7.github.io/Skills/docs/contract-game.html): 19 commercial contract types and 297 headings from public SEC exhibits, with a quiz mode
 - Legal workflows: [contract review](https://github.com/amanuelmamo7/Skills/blob/main/skills/commercial-contract-review/SKILL.md), [research memos](https://github.com/amanuelmamo7/Skills/blob/main/skills/legal-research-memo/SKILL.md), [client advice letters](https://github.com/amanuelmamo7/Skills/blob/main/skills/client-advice-letter/SKILL.md)
 
-**[StreamSmart](https://streamsmart-web.vercel.app)** · an AI app that recommends streaming bundles. Live product; source is private.
+**[StreamSmart](https://streamsmart.app)** · an AI app that recommends streaming bundles. Live product; source is private.
 
 ### How I work
 
